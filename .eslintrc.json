@@ -1,0 +1,15 @@
+{
+  "extends": ["next/core-web-vitals", "airbnb","plugin:prettier/recommended"],
+  "parser":"@tpescript-eslint/parser",
+  "parserOptions":{
+    "esmaVersion":"latest",
+    "sourceType": "module"
+  },
+  "rules":{
+    "max-len": ["error", 140],
+    "quotes": [2, "double", { "avoidEscape": true }]
+
+  }
+  
+  
+}
